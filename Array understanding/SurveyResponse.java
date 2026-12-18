@@ -14,7 +14,7 @@ public class SurveyResponse{
 			}
 			catch(ArrayIndexOutOfBoundsException e){
 				System.out.println(e);
-				System.out.printf("response[%d] = %d%n", indexResponses, responses[indexResponses]);			
+				System.out.printf("response[%d] = %d%n", index90Responses, responses[indexResponses]);			
 			}
 		}
 		for(int rating = 1; rating < frequency.length; rating++){

@@ -37,7 +37,7 @@ public class Account{
 			balance = balance - withdrawnAmount;
 		}	
 	}
-	public static void displayAccount(Account()){
-	System.out.print("The Account holder is %s%nThe colour of the account is %s%nThe Current balance is %.2f%n ", Account.getName, Account.getColour, Account.getBalance);	
+	public void displayAccount(String name, String colour, double balance){
+	System.out.printf("The Account holder is %s%nThe colour of the account is %s%nThe Current balance is %.2f%n ", name, colour, balance);	
 	}
 }
